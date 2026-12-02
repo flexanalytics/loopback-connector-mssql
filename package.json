@@ -1,9 +1,9 @@
 {
   "name": "loopback-connector-mssql",
-  "version": "3.8.0",
+  "version": "4.0.0",
   "description": "Microsoft SQL Server connector for LoopBack",
   "engines": {
-    "node": ">=10"
+    "node": ">=22"
   },
   "keywords": [
     "StrongLoop",
@@ -16,11 +16,11 @@
   ],
   "main": "index.js",
   "dependencies": {
-    "async": "^3.1.0",
-    "debug": "^4.3.1",
-    "loopback-connector": "^5.0.1",
-    "mssql": "^6.4.0",
-    "strong-globalize": "^5.0.0"
+    "async": "^3.2.6",
+    "debug": "^4.4.3",
+    "loopback-connector": "^8.0.5",
+    "mssql": "^12.8.4",
+    "strong-globalize": "^6.0.6"
   },
   "devDependencies": {
     "bluebird": "^3.5.5",
@@ -50,7 +50,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/strongloop/loopback-connector-mssql.git"
+    "url": "https://github.com/flexanalytics/loopback-connector-mssql.git"
   },
   "copyright.owner": "IBM Corp.",
   "license": "MIT"

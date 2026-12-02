@@ -126,6 +126,16 @@ see [node-mssql documentation](https://github.com/patriksimek/node-mssql#config
       <td> </td>
       <td>Qualified username with host name, for example "user@your.sqlserver.dns.host".</td>
     </tr>
+    <tr>
+      <td>trustServerCertificate</td>
+      <td>Boolean</td>
+      <td>true</td>
+      <td>Skip validation of the server's TLS certificate. Defaults to <code>true</code> to match the
+        behaviour of earlier releases (mssql 6), so servers with self-signed certificates keep working.
+        Set to <code>false</code> to validate the certificate. Also honoured inside <code>options</code>.
+        Not applied to <code>url</code> connection strings.
+      </td>
+    </tr>
   </tbody>
 </table>
 

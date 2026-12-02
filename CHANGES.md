@@ -1,3 +1,26 @@
+2026-12-02, Version 4.0.0
+=========================
+
+Maintained fork: flexanalytics/loopback-connector-mssql (upstream is archived).
+
+ * BREAKING: require Node.js 22+ (loopback-connector 8)
+
+ * upgrade mssql 6 -> 12 (tedious 6 -> 19). Removes the deprecated adal-node
+   and @azure/ms-rest-* dependencies and their security advisories
+
+ * upgrade loopback-connector 5 -> 8 (msgpack5 6.1, uuid 14) and
+   strong-globalize 5 -> 6
+
+ * keep trustServerCertificate defaulting to true (the mssql 6 / tedious 6
+   behaviour) so existing connections to servers with self-signed
+   certificates keep working; set trustServerCertificate: false to validate
+
+ * pass mssql a copy of the datasource settings (mssql 12 mutates the
+   config it is given)
+
+ * cancel query: expose options.cancelFn to cancel a running request (Andrew Taft)
+
+
 2020-03-10, Version 3.8.0
 =========================
 
