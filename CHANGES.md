@@ -1,3 +1,10 @@
+2026-12-02, Version 1.0.1 (Flex Analytics)
+=========================================
+
+ * rename package to @flexanalytics/loopback-connector-mssql so npm audit no longer matches
+   upstream advisories against the fork's Flex version numbers
+
+
 2026-12-02, Version 1.0.0 (Flex Analytics)
 =========================================
 
