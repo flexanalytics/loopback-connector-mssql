@@ -1,5 +1,5 @@
-2026-12-02, Version 4.0.0
-=========================
+2026-12-02, Version 1.0.0 (Flex Analytics)
+=========================================
 
 Maintained fork: flexanalytics/loopback-connector-mssql (upstream is archived).
 
